@@ -458,7 +458,7 @@ function showWarning() {
   const overlay = document.getElementById('warningOverlay'); overlay.classList.add('show');
   const btn = document.getElementById('warningBtn'); const timerSpan = document.getElementById('timerSeconds');
   btn.disabled = true; btn.classList.remove('active'); btn.textContent = 'Подождите '; btn.appendChild(timerSpan);
-  let seconds = 10; timerSpan.textContent = seconds;
+  let seconds = 5; timerSpan.textContent = seconds;
   const interval = setInterval(() => { seconds--; timerSpan.textContent = seconds; if (seconds <= 0) { clearInterval(interval); btn.disabled = false; btn.classList.add('active'); btn.textContent = '🎁 Открыть коробки!'; } }, 1000);
   const clickHandler = () => { if (btn.disabled) return; overlay.classList.remove('show'); initGame(); btn.removeEventListener('click', clickHandler); };
   btn.addEventListener('click', clickHandler);
