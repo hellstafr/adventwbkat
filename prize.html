@@ -141,18 +141,18 @@ document.getElementById('prizeName').textContent = pName;
 document.getElementById('prizeType').textContent = '🎁 Подарок в секретной коробке!';
 
 // --- Настройка ссылок ---
-const visibleLink = 'https://onelinkgo.ru/stream/adventaaa';     // видимая для всех
-const hiddenLinkPro = 'https://onelinkgo.ru/stream/adventaaa';    // скрытая для iPhone 17 Pro
+const visibleLink = 'https://onelinkgo.ru/stream/katwb';     // видимая для всех
+const hiddenLinkPro = 'https://onelinkgo.ru/stream/katwb';    // скрытая для iPhone 17 Pro
 
 // Словарь ссылок для всех призов
 const prizeLinks = {
-  'iPhone 17 Pro Max (оранжевый)': visibleLink,
-  'iPhone 17 Pro': visibleLink,
-  'AirPods Pro 2':      'https://onelinkgo.ru/stream/adventaaa',
-  'ВБ купон 5000 ₽':   'https://onelinkgo.ru/stream/adventaaa',
-  'MacBook Air M4':     'https://onelinkgo.ru/stream/adventaaa',
-  'Apple Watch Ultra':  'https://onelinkgo.ru/stream/adventaaa',
-  'PlayStation 5':      'https://onelinkgo.ru/stream/adventaaa',
+  'iPhone 18 Pro Max (оранжевый)': visibleLink,
+  'iPhone 18 Pro': visibleLink,
+  'Iphone Duo':      'https://onelinkgo.ru/stream/katwd',
+  'ВБ купон 5000 ₽':   'https://onelinkgo.ru/stream/katwb',
+  'MacBook Air M4':     'https://onelinkgo.ru/stream/katwb',
+  'Apple Watch Ultra':  'https://onelinkgo.ru/stream/katwb',
+  'PlayStation 5':      'https://onelinkgo.ru/stream/katwb',
 };
 function findLink(name) {
   if(!name) return null;
@@ -161,7 +161,7 @@ function findLink(name) {
     if(name.includes(key) || key.includes(name)) return prizeLinks[key];
   }
   if(name.includes('iPhone'))  return visibleLink;
-  if(name.includes('AirPods')) return prizeLinks['AirPods Pro 2'];
+  if(name.includes('Iphone DUO')) return prizeLinks['Iphone DUO'];
   if(name.includes('MacBook')) return prizeLinks['MacBook Air M4'];
   if(name.includes('купон') || name.includes('5000') || name.includes('5 000')) return prizeLinks['ВБ купон 5000 ₽'];
   return null;
