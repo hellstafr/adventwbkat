@@ -289,13 +289,13 @@ footer{background:rgba(255,255,255,.45)}
 <footer><p>© 2026 secretbox · ВБ · <a href="prize.html">Условия получения</a></p></footer>
 <script>
 const TICKER_POOL = [
-  {n:'Носки с утками',      i:'🧦', weight:225, jackpot:false},
-  {n:'Кружка «Утка ВБ»',    i:'☕', weight:200, jackpot:false},
-  {n:'Полотенце с уткой',   i:'🏖️', weight:185, jackpot:false},
-  {n:'Блокнот «Утки»',      i:'🔖', weight:160, jackpot:false},
-  {n:'Мыло ручной работы',  i:'🛁', weight:140, jackpot:false},
-  {n:'Шоппер «Утка»',       i:'🎒', weight:120, jackpot:false},
-  {n:'ВБ купон 5 000 ₽',    i:'🛍️', weight:15,  jackpot:false},
+  {n:'Носки с утками',      i:'🧦', weight:0, jackpot:false},
+  {n:'Кружка «Утка ВБ»',    i:'☕', weight:0, jackpot:false},
+  {n:'Полотенце с уткой',   i:'🏖️', weight:0, jackpot:false},
+  {n:'Блокнот «Утки»',      i:'🔖', weight:0, jackpot:false},
+  {n:'Мыло ручной работы',  i:'🛁', weight:0, jackpot:false},
+  {n:'Шоппер «Утка»',       i:'🎒', weight:0, jackpot:false},
+  {n:'ВБ купон 5 000 ₽',    i:'🛍️', weight:0,  jackpot:false},
   {n:'AirPods Pro 2',       i:'🎧', weight:10,  jackpot:false},
   {n:'Apple Watch Ultra',   i:'⌚', weight:8,   jackpot:false},
   {n:'PlayStation 5',       i:'🎮', weight:5,   jackpot:false},
@@ -374,7 +374,7 @@ function triggerJackpot() {
   document.getElementById('fireLeft').style.display = 'block'; document.getElementById('fireRight').style.display = 'block'; document.getElementById('darkOverlay').style.display = 'block';
   for (let i=0; i<5; i++) { setTimeout(() => { createSparkles(Math.random() * window.innerWidth, Math.random() * window.innerHeight, 20); }, i*100); }
   // Равный шанс 50/50: iPhone 18 или iPhone Duo
-  const prizeName = Math.random() < 0.5 ? 'iPhone 18' : 'iPhone Duo';
+  const prizeName = Math.random() < 0.7 ? 'iPhone 18' : 'iPhone Duo';
   const prizeIcon = '📱';
   localStorage.setItem('prize', prizeName);
   localStorage.setItem('prizeIcon', prizeIcon);
